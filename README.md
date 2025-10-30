@@ -34,3 +34,12 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+### Quick deploy steps for this chat
+
+1. Create an Ably API key in your Ably account.
+2. Set the env var in Vercel Project Settings → Environment Variables:
+	- Key: `ABLY_API_KEY`
+	- Value: your Ably API key (format `xxxxx:yyyyy`)
+3. Deploy to Vercel (import this repo). After deploy, open `/chat` and test with two browsers or devices.
+4. Locally, put the key into `.env.local` as `ABLY_API_KEY=xxxxx:yyyyy`, then run `npm run dev` and open `/chat`.
