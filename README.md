@@ -1,4 +1,4 @@
-##Real-Time Chat App with Ably
+## Real-Time Chat App with Ably
 
 This project is a real-time chat application built with React and Ably Realtime, allowing users to send and receive messages instantly.
 Messages are retained for 72 hours (3 days) using Ably’s message history feature and are stored locally for persistence across page refreshes.
